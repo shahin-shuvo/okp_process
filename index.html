@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c37">
+  <meta name="description" content="A step-by-step guide to the OKP process after arriving in Kuwait.">
+  <title>OKP Process Guide | Kuwait</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #183431;
+      --muted: #5d716d;
+      --green: #176b57;
+      --green-dark: #123c37;
+      --mint: #e5f3ed;
+      --gold: #e6ad4d;
+      --paper: #fffefa;
+      --canvas: #f4f6f1;
+      --line: #dce5de;
+      --blue: #eaf2fb;
+      --shadow: 0 14px 38px rgba(27, 59, 50, .08);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--green-dark); }
+    button, input { font: inherit; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 24px 88px;
+      color: #fff;
+      background:
+        radial-gradient(ellipse at 85% 5%, rgba(123, 190, 150, .25), transparent 33%),
+        linear-gradient(125deg, #123c37 0%, #176b57 68%, #21836a 100%);
+    }
+    .hero::after {
+      position: absolute;
+      right: -70px;
+      bottom: -230px;
+      width: 510px;
+      height: 510px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      box-shadow: 0 0 0 42px rgba(255,255,255,.035), 0 0 0 90px rgba(255,255,255,.025);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-inner, main, footer { width: min(100% - 40px, 1000px); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 18px;
+      color: #c7e7d8;
+      font-size: .78rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 24px; height: 2px; background: var(--gold); content: ""; }
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 4.25rem);
+      letter-spacing: -.055em;
+      line-height: 1.04;
+    }
+    .hero-copy {
+      max-width: 610px;
+      margin: 20px 0 28px;
+      color: #e3f0e9;
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 12px;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); color: #fff; background: rgba(255,255,255,.12); }
+    .button.primary { border-color: #f4c76e; background: #f4c76e; color: #273b30; }
+    .button.primary:hover { background: #ffda8e; }
+    .hero-note { color: #d1e7db; font-size: .88rem; }
+    main { position: relative; margin-top: -44px; }
+    .overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 24px;
+      border: 1px solid rgba(255,255,255,.75);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+    .overview h2 { margin: 0 0 4px; font-size: 1.08rem; }
+    .overview p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .progress-wrap { width: min(270px, 32vw); }
+    .progress-label { display: flex; justify-content: space-between; margin-bottom: 7px; color: var(--muted); font-size: .8rem; font-weight: 700; }
+    .progress-track { height: 9px; overflow: hidden; border-radius: 99px; background: #e8eee9; }
+    .progress-bar { width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #27876b, #80c69a); transition: width .25s ease; }
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 24px 0 34px;
+    }
+    .info-card {
+      display: flex;
+      gap: 13px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: #fff;
+    }
+    .info-icon {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--mint);
+      color: var(--green);
+      font-weight: 800;
+    }
+    .info-card h2 { margin: 0 0 3px; font-size: .97rem; }
+    .info-card p { margin: 0; color: var(--muted); font-size: .88rem; }
+    .section-heading { margin: 0 0 17px; }
+    .section-heading h2 { margin: 0; font-size: clamp(1.55rem, 4vw, 2rem); letter-spacing: -.035em; }
+    .section-heading p { margin: 4px 0 0; color: var(--muted); }
+    .timeline { position: relative; display: grid; gap: 14px; padding-bottom: 14px; }
+    .timeline::before {
+      position: absolute;
+      top: 28px;
+      bottom: 40px;
+      left: 25px;
+      width: 2px;
+      background: #cfdfd4;
+      content: "";
+    }
+    .step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 16px;
+      scroll-margin-top: 18px;
+    }
+    .step-marker {
+      z-index: 1;
+      display: grid;
+      width: 52px;
+      height: 52px;
+      place-items: center;
+      border: 4px solid var(--canvas);
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      font-size: .83rem;
+      font-weight: 800;
+      box-shadow: 0 0 0 1px #c8dbce;
+    }
+    .step-card {
+      min-width: 0;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: #fff;
+      box-shadow: 0 6px 20px rgba(27, 59, 50, .035);
+    }
+    .step-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .step-kicker { margin: 0 0 3px; color: var(--green); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .step h3 { margin: 0; font-size: clamp(1.08rem, 3vw, 1.3rem); letter-spacing: -.025em; line-height: 1.3; }
+    .done-control {
+      display: inline-flex;
+      flex: 0 0 auto;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: .78rem;
+      font-weight: 700;
+    }
+    .done-control input { width: 16px; height: 16px; margin: 0; accent-color: var(--green); }
+    .step-content { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 22px; margin-top: 17px; }
+    .detail { min-width: 0; }
+    .detail.wide { grid-column: 1 / -1; }
+    .detail-label { display: block; margin-bottom: 3px; color: #73837e; font-size: .71rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .detail p, .detail ul { margin: 0; font-size: .92rem; }
+    .detail ul { padding-left: 19px; }
+    .detail li + li { margin-top: 3px; }
+    .callout {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      background: #fff8e9;
+      color: #55472f;
+      font-size: .87rem;
+    }
+    .callout strong { color: #3f382b; }
+    .step.is-done .step-card { border-color: #b8d9c5; background: #fbfefb; }
+    .step.is-done .step-marker { background: #397d5c; }
+    .step.is-done h3 { color: #60756a; }
+    .link-list { display: grid; gap: 8px; }
+    .resource-link { overflow-wrap: anywhere; font-size: .88rem; }
+    .notice {
+      margin: 28px 0 42px;
+      padding: 20px 22px;
+      border: 1px solid #d6e2ed;
+      border-radius: 16px;
+      background: var(--blue);
+    }
+    .notice h2 { margin: 0 0 5px; font-size: 1rem; }
+    .notice p { margin: 0; color: #43596d; font-size: .9rem; }
+    footer {
+      padding: 0 0 34px;
+      color: var(--muted);
+      font-size: .82rem;
+      text-align: center;
+    }
+    .reset-button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--green);
+      cursor: pointer;
+      font-size: .8rem;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    :focus-visible { outline: 3px solid #e6ad4d; outline-offset: 3px; }
+    @media (max-width: 640px) {
+      .hero { padding: 34px 0 76px; }
+      .hero-inner, main, footer { width: min(100% - 28px, 1000px); }
+      .hero-copy { margin: 15px 0 22px; }
+      .hero-actions { align-items: flex-start; }
+      .hero-note { flex-basis: 100%; }
+      main { margin-top: -35px; }
+      .overview { grid-template-columns: 1fr; gap: 15px; padding: 18px; }
+      .progress-wrap { width: 100%; }
+      .intro { grid-template-columns: 1fr; gap: 10px; margin: 18px 0 28px; }
+      .info-card { padding: 15px; }
+      .timeline { gap: 11px; }
+      .timeline::before { left: 21px; }
+      .step { grid-template-columns: 44px minmax(0, 1fr); gap: 10px; }
+      .step-marker { width: 44px; height: 44px; font-size: .76rem; }
+      .step-card { padding: 17px 15px; border-radius: 14px; }
+      .step-top { flex-direction: column; }
+      .done-control { order: -1; align-self: flex-end; margin-bottom: -6px; }
+      .step-content { grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
+      .detail.wide { grid-column: auto; }
+      .notice { margin: 20px 0 32px; padding: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Your arrival-to-ID roadmap</p>
+      <h1>After you arrive in Kuwait</h1>
+      <p class="hero-copy">A practical, step-by-step guide to the OKP process—from airport immigration through your Civil ID and Military ID.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#step-1">Start with Step 1 <span aria-hidden="true">&nbsp;→</span></a>
+        <span class="hero-note">10 main steps + 1 early-preparation task · Track your progress</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="overview" aria-label="Process progress">
+      <div>
+        <h2>Your progress</h2>
+        <p>Tick off each task when complete. Your progress is saved in this browser.</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progress-count">0 of 11 complete</span><span id="progress-percent">0%</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Process tasks completed" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0">
+          <div class="progress-bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" aria-label="Before you begin">
+      <article class="info-card">
+        <span class="info-icon" aria-hidden="true">01</span>
+        <div><h2>Keep your documents together</h2><p>Carry your passport and keep clear copies of your visa, sealed pages, medical papers, and receipts as you move through the steps.</p></div>
+      </article>
+      <article class="info-card">
+        <span class="info-icon" aria-hidden="true">→</span>
+        <div><h2>Follow the sequence</h2><p>Some steps depend on instructions, results, or documents from an earlier step. Check with the named office before travelling.</p></div>
+      </article>
+    </section>
+
+    <div class="section-heading">
+      <h2>The process, step by step</h2>
+      <p>Start at the airport and continue down the timeline. Each card tells you the action, what to prepare, and what happens next.</p>
+    </div>
+
+    <section class="timeline" aria-label="OKP process steps">
+      <article class="step" id="step-1" data-step="1">
+        <div class="step-marker" aria-hidden="true">01</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">At the airport</p><h3>Complete fingerprinting at Immigration</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 1 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Where</span><p>Kuwait airport, Immigration counter.</p></div>
+            <div class="detail"><span class="detail-label">Have ready</span><p>Your passport and entry visa.</p></div>
+            <div class="detail wide"><span class="detail-label">What to do</span><p>Give your fingerprints while passing through Immigration.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-1a" data-step="1a">
+        <div class="step-marker" aria-hidden="true">1A</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">After arrival · Prepare early</p><h3>Translate and stamp your Police Clearance Certificate</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Police Clearance Certificate task complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Translation</span><p>Get the Police Clearance Certificate (PCC) translated into Arabic. Your draft mentions local shops such as Global Translator.</p></div>
+            <div class="detail"><span class="detail-label">MOI stamp</span><p>Get a 5 KD stamp from MOI on the original PCC.</p></div>
+          </div>
+          <div class="callout"><strong>Keep both documents:</strong> You will need the MOI-stamped original and its Arabic translation for the residency visa stage.</div>
+        </div>
+      </article>
+
+      <article class="step" id="step-2" data-step="2">
+        <div class="step-marker" aria-hidden="true">02</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">After joining</p><h3>Send your Arrival Report to BMC HQ</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 2 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Prepare</span><ul><li>Arrival Report</li><li>Copies of your passport and entry visa</li><li>Copy of the passport page sealed at Immigration</li></ul></div>
+            <div class="detail"><span class="detail-label">Typical processing time</span><p>About 2 days.</p></div>
+            <div class="detail wide"><span class="detail-label">What to do</span><p>Send the documents to BMC HQ after joining. Follow up; your draft notes that hand delivery may be faster.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-3" data-step="3">
+        <div class="step-marker" aria-hidden="true">03</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">Wait for the instruction</p><h3>BMC HQ forwards your report to SPAB</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 3 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">What happens</span><p>BMC HQ receives the Arrival Report and forwards it to SPAB. SPAB issues the medical instruction.</p></div>
+            <div class="detail"><span class="detail-label">Typical processing time</span><p>3–4 days.</p></div>
+            <div class="detail wide"><span class="detail-label">Your next action</span><p>Contact the Interpreter at SPAB regularly to check whether the instruction has been issued.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-4" data-step="4">
+        <div class="step-marker" aria-hidden="true">04</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">Primary medical test</p><h3>Collect the instruction and go to the AFH Medical Examination Center</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 4 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Before you go</span><p>Once SPAB issues the instruction, collect it from SPAB. Contact the Staff Officer at the Medical Examination Center to confirm AFH has forwarded it.</p></div>
+            <div class="detail"><span class="detail-label">Bring</span><ul><li>Passport copy and entry visa</li><li>Photo in civil dress</li><li>Medical certificate (MS Form) from Bangladesh</li></ul></div>
+            <div class="detail wide"><span class="detail-label">At the center</span><p>Go to the AFH Medical Examination Center for the Primary Medical Test. Tests listed in your draft: blood and urine.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-5" data-step="5">
+        <div class="step-marker" aria-hidden="true">05</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">Next medical instruction</p><h3>Submit the AFH Medical Form to SPAB</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 5 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">What to do</span><p>Collect the Medical Form from AFH and submit it to SPAB.</p></div>
+            <div class="detail"><span class="detail-label">What happens next</span><p>SPAB issues the medical instruction for the Sabah Medical.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-6" data-step="6">
+        <div class="step-marker" aria-hidden="true">06</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">Sabah Hospital</p><h3>Book and attend your Sabah Medical</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 6 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail wide"><span class="detail-label">1 · Book online</span><p>After receiving SPAB's instruction, book an appointment. Your draft says the next available date is normally the following day.</p><div class="link-list"><a class="resource-link" href="https://eservices.moh.gov.kw/SPCMS/ExpatAppointmentRequest.aspx" target="_blank" rel="noopener noreferrer">Open MOH expatriate medical appointment booking ↗</a></div></div>
+            <div class="detail"><span class="detail-label">2 · Attend</span><p>Go to Sabah Hospital on your appointment date and bring the Medical Form.</p></div>
+            <div class="detail"><span class="detail-label">Tests and fee</span><p>Chest X-ray, HIV, hepatitis, and malaria. Fee: 10 KD, payable online by KNET (as noted in your draft).</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-7" data-step="7">
+        <div class="step-marker" aria-hidden="true">07</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">Health check → insurance → residency</p><h3>Check your result, buy insurance, and submit your residency documents</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 7 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail wide"><span class="detail-label">1 · Check your health status</span><div class="link-list"><a class="resource-link" href="https://www.moi.gov.kw/main/eservices/residence/health-check-status" target="_blank" rel="noopener noreferrer">Check health-check status on the MOI website ↗</a></div></div>
+            <div class="detail"><span class="detail-label">2 · If passed</span><p>Buy 2-year online health insurance (200 KD, as stated in your draft), then download the insurance form.</p><div class="link-list"><a class="resource-link" href="https://insonline.moh.gov.kw/Insurance/onlineLogin.jsp?language=en" target="_blank" rel="noopener noreferrer">Open online health insurance service ↗</a></div></div>
+            <div class="detail"><span class="detail-label">3 · Submit to SPAB</span><p>Submit the health insurance form to SPAB for the residency visa.</p></div>
+            <div class="detail wide"><span class="detail-label">Prepare these documents</span><ul><li>Sealed e-visa and passport</li><li>Health insurance certificate</li><li>MOI-stamped PCC and its Arabic translation</li></ul></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-8" data-step="8">
+        <div class="step-marker" aria-hidden="true">08</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">After receiving your residency visa</p><h3>Apply for your Civil ID</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 8 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Prepare</span><ul><li>Passport and residency visa</li><li>Blue-background photo in civil dress</li><li>Proof of residency or house contract</li></ul></div>
+            <div class="detail"><span class="detail-label">Submit and check</span><p>Submit the documents, then check your application status through PACI.</p><div class="link-list"><a class="resource-link" href="https://services.paci.gov.kw/?lang=ar&amp;serviceType=2" target="_blank" rel="noopener noreferrer">Open PACI services ↗</a></div></div>
+            <div class="detail wide"><span class="detail-label">Payment</span><p>Your draft says a payment option may appear after 2–3 hours if the documents are in order. Pay the 5 KD fee when it becomes available.</p></div>
+          </div>
+          <div class="callout"><strong>Then wait for your Civil ID.</strong> Keep checking your application status while it is being processed.</div>
+        </div>
+      </article>
+
+      <article class="step" id="step-9" data-step="9">
+        <div class="step-marker" aria-hidden="true">09</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">PACI · South Surra</p><h3>Collect your Civil ID card</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 9 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail"><span class="detail-label">Check readiness</span><p>After paying, use the Kuwait Mobile ID app to watch for a notification, or check your status online.</p></div>
+            <div class="detail"><span class="detail-label">Go when it is ready</span><p>Visit the PACI Office in South Surra and show the notification in the app.</p></div>
+            <div class="detail wide"><span class="detail-label">At the office</span><p>Staff will give you a card and tell you which booth to use. Insert the card into that booth to receive your Civil ID.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" id="step-10" data-step="10">
+        <div class="step-marker" aria-hidden="true">10</div>
+        <div class="step-card">
+          <div class="step-top">
+            <div><p class="step-kicker">After your Civil ID is ready</p><h3>Start your Military ID (Mil ID) process</h3></div>
+            <label class="done-control"><input class="step-check" type="checkbox" aria-label="Mark Step 10 complete"> Done</label>
+          </div>
+          <div class="step-content">
+            <div class="detail wide"><span class="detail-label">1 · Get a Joining Letter</span><p>Request a Joining Letter from your section, signed by your Mudir/Boss, and send it to SPAB. SPAB will process your Mil ID after receiving it.</p></div>
+            <div class="detail"><span class="detail-label">2 · Prepare documents</span><ul><li>Civil ID copy</li><li>Entry visa copy</li><li>Civil ID application form signed by your Mudir/Boss</li></ul></div>
+            <div class="detail"><span class="detail-label">3 · Submit</span><p>Send the documents through the online portal. Also send a hard-copy photo in military uniform with a white background.</p></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <aside class="notice">
+      <h2>Please confirm current requirements before acting</h2>
+      <p>This guide is organized from a personal process draft, not an official government notice. Processing times, fees, document requirements, appointment rules, and service links can change. Confirm the latest instructions with SPAB, BMC HQ, AFH, MOI, MOH, or PACI as applicable. Contact the relevant office if your case differs.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>OKP Kuwait · After-arrival process guide</p>
+    <button class="reset-button" id="reset-progress" type="button">Reset saved checkmarks</button>
+  </footer>
+
+  <script>
+    (function () {
+      var storageKey = "okp-process-progress-v1";
+      var checks = Array.prototype.slice.call(document.querySelectorAll(".step-check"));
+      var bar = document.querySelector(".progress-bar");
+      var count = document.getElementById("progress-count");
+      var percent = document.getElementById("progress-percent");
+      var progress = document.querySelector(".progress-track");
+
+      function updateProgress() {
+        var completed = 0;
+        checks.forEach(function (check) {
+          var step = check.closest(".step");
+          step.classList.toggle("is-done", check.checked);
+          if (check.checked) completed += 1;
+        });
+        var value = Math.round((completed / checks.length) * 100);
+        bar.style.width = value + "%";
+        count.textContent = completed + " of " + checks.length + " complete";
+        percent.textContent = value + "%";
+        progress.setAttribute("aria-valuenow", String(completed));
+      }
+
+      try {
+        var saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+        checks.forEach(function (check) {
+          check.checked = saved[check.closest(".step").dataset.step] === true;
+        });
+      } catch (error) {
+        checks.forEach(function (check) { check.checked = false; });
+      }
+      updateProgress();
+
+      checks.forEach(function (check) {
+        check.addEventListener("change", function () {
+          var saved = {};
+          checks.forEach(function (item) {
+            saved[item.closest(".step").dataset.step] = item.checked;
+          });
+          try {
+            localStorage.setItem(storageKey, JSON.stringify(saved));
+          } catch (error) {
+            // Progress still updates for this page view if browser storage is unavailable.
+          }
+          updateProgress();
+        });
+      });
+
+      document.getElementById("reset-progress").addEventListener("click", function () {
+        checks.forEach(function (check) { check.checked = false; });
+        try {
+          localStorage.removeItem(storageKey);
+        } catch (error) {
+          // The visible checkmarks are still cleared for this page view.
+        }
+        updateProgress();
+      });
+    }());
+  </script>
+</body>
+</html>
